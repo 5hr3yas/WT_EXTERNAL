@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VNRVJIET College Portal</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<header class="site-header">
+    <div class="brand">
+        <img src="https://yt3.googleusercontent.com/lu0ANuVFWcWDMZptxjDczRsnDCTGb65KmOQgQA4SpC1Z6nhiP_hgHol6JQEDX_Z4zMdZpxZiNg=s900-c-k-c0x00ffffff-no-rj" alt="VNRVJIET Logo" />
+        <div>
+            <h1>VNRVJIET College Portal</h1>
+            <p>Student records management with Servlets, JSP, and Hibernate</p>
+        </div>
+    </div>
+    <nav>
+        <a href="index.jsp">Home</a>
+        <a href="students">Student Records</a>
+        <a href="students?action=new">Add Student</a>
+    </nav>
+</header>
+
